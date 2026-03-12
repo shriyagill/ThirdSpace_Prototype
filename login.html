@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Log In - ThirdSpace</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="brand">
+            <div class="brand-badge">TS</div>
+            <span>ThirdSpace</span>
+        </div>
+
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="signup.html">Sign Up</a>
+        </div>
+    </nav>
+
+    <div class="container">
+        <div class="grid-2">
+            <div class="card">
+                <h2>Log In</h2>
+                <p class="card-intro">
+                    Returning users can jump straight back into the third-space networking flow
+                    and connect with people they’ve just met.
+                </p>
+
+                <form onsubmit="loginUser(event)">
+                    <div class="form-grid">
+                        <div class="full-width">
+                            <label for="loginEmail">Email</label>
+                            <input id="loginEmail" type="email" required>
+                        </div>
+
+                        <div class="full-width">
+                            <label for="loginPassword">Password</label>
+                            <input id="loginPassword" type="password" required>
+                        </div>
+
+                        <div class="full-width">
+                            <button class="btn primary" type="submit">Log In</button>
+                        </div>
+                    </div>
+                </form>
+
+                <div id="loginMessage"></div>
+            </div>
+
+            <div class="card">
+                <h2>Demo Accounts</h2>
+                <p class="card-intro">
+                    These are seeded prototype accounts you can use while testing the flow.
+                </p>
+
+                <div class="side-card">
+                    <h3>Shriya Gill</h3>
+                    <p>shriya@example.com<br>password: 1234</p>
+                </div>
+
+                <div class="side-card">
+                    <h3>Rachi Bhavsar</h3>
+                    <p>rachi@example.com<br>password: 1234</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>

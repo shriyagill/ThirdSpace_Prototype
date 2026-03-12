@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign Up - ThirdSpace</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="brand">
+            <div class="brand-badge">TS</div>
+            <span>ThirdSpace</span>
+        </div>
+
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="login.html">Log In</a>
+        </div>
+    </nav>
+
+    <div class="container">
+        <div class="grid-2">
+            <div class="card">
+                <h2>Create Your Account</h2>
+                <p class="card-intro">
+                    This is Person A’s first step after scanning the QR code. Their account
+                    becomes the starting point for intentional connection-building in the third space.
+                </p>
+
+                <form onsubmit="signupUser(event)">
+                    <div class="form-grid">
+                        <div>
+                            <label for="fullName">Full Name</label>
+                            <input id="fullName" type="text" required>
+                        </div>
+
+                        <div>
+                            <label for="email">Email</label>
+                            <input id="email" type="email" required>
+                        </div>
+
+                        <div>
+                            <label for="password">Password</label>
+                            <input id="password" type="password" required>
+                        </div>
+
+                        <div>
+                            <label for="role">Role</label>
+                            <input id="role" type="text" placeholder="Student, Founder, SWE Intern..." required>
+                        </div>
+
+                        <div>
+                            <label for="company">Company / School</label>
+                            <input id="company" type="text" required>
+                        </div>
+
+                        <div>
+                            <label for="interests">Interests</label>
+                            <input id="interests" type="text" placeholder="AI, startups, networking, design" required>
+                        </div>
+
+                        <div class="full-width">
+                            <button class="btn primary" type="submit">Create Account</button>
+                        </div>
+                    </div>
+                </form>
+
+                <div id="signupMessage"></div>
+            </div>
+
+            <div class="card">
+                <h2>Why accounts matter</h2>
+                <p class="card-intro">
+                    In your concept, Person B already has an account. That means Nodalli Connect
+                    can compare profiles, identify overlap, and generate more useful AI insights.
+                </p>
+
+                <div class="side-card">
+                    <h3>What gets matched</h3>
+                    <p>
+                        Profile interests, roles, company or school background, and conversation notes
+                        all contribute to the connection analysis.
+                    </p>
+                </div>
+
+                <div class="side-card">
+                    <h3>Prototype benefit</h3>
+                    <p>
+                        Even in demo mode, this makes the product feel like a real networking platform,
+                        not just a form with generated text.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>

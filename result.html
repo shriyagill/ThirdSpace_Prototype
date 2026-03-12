@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Insights - ThirdSpace</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body onload="loadResultPage()">
+    <nav class="navbar">
+        <div class="brand">
+            <div class="brand-badge">TS</div>
+            <span>ThirdSpace</span>
+        </div>
+
+        <div class="nav-links">
+            <a href="connect.html">Back</a>
+            <a href="#" onclick="logout()">Log Out</a>
+        </div>
+    </nav>
+
+    <div class="container">
+        <div class="card">
+            <h2>AI Connection Insights</h2>
+            <p class="card-intro">
+                Here is the relationship analysis generated from Person A, Person B,
+                their shared third-space context, and the submitted conversation notes.
+            </p>
+
+            <div class="result-layout">
+                <div>
+                    <div class="result-section">
+                        <h3>Connection Summary</h3>
+                        <p id="summary"></p>
+                    </div>
+
+                    <div class="result-section">
+                        <h3>Shared Third Space</h3>
+                        <p id="thirdSpaceText"></p>
+                    </div>
+
+                    <div class="result-section">
+                        <h3>Shared Interests</h3>
+                        <div id="sharedInterestTags"></div>
+                    </div>
+
+                    <div class="result-section">
+                        <h3>Suggested Follow-Up</h3>
+                        <div class="followup-box">
+                            <p id="followUp"></p>
+                        </div>
+                    </div>
+
+                    <div class="result-section">
+                        <h3>Recommended Next Step</h3>
+                        <p id="recommendedAction"></p>
+                    </div>
+                </div>
+
+                <div>
+                    <div class="result-section">
+                        <h3>Connection Snapshot</h3>
+
+                        <div class="metric-row">
+                            <div class="metric-box">
+                                <h4>People</h4>
+                                <p id="peopleText"></p>
+                            </div>
+
+                            <div class="metric-box">
+                                <h4>Strength</h4>
+                                <p id="strength"></p>
+                            </div>
+
+                            <div class="metric-box">
+                                <h4>Goal</h4>
+                                <p id="goal"></p>
+                            </div>
+
+                            <div class="metric-box">
+                                <h4>Status</h4>
+                                <p>Ready to follow up</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="result-section">
+                        <h3>Suggested Actions</h3>
+                        <div class="action-buttons">
+                            <button class="btn primary">Share Resource</button>
+                            <button class="btn secondary">Schedule Coffee</button>
+                            <button class="btn light">Connect on LinkedIn</button>
+                            <button class="btn light">Check In Later</button>
+                        </div>
+                    </div>
+
+                    <div class="result-section">
+                        <h3>Pitch angle</h3>
+                        <p>
+                            ThirdSpace transforms casual third-space encounters
+                            into intentional, trackable, AI-supported relationship opportunities.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="app.js?v=2"></script>
+</body>
+</html>

@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Connect - ThirdSpace</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body onload="loadConnectPage()">
+    <nav class="navbar">
+        <div class="brand">
+            <div class="brand-badge">TS</div>
+            <span>ThirdSpace</span>
+        </div>
+
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="#" onclick="logout()">Log Out</a>
+        </div>
+    </nav>
+
+    <div class="container">
+        <div class="grid-2">
+            <div class="card">
+                <h2>Connect with Person B</h2>
+                <p id="welcomeText" class="card-intro"></p>
+
+                <form onsubmit="analyzeConnection(event)">
+                    <div class="form-grid">
+                        <div class="full-width">
+                            <label for="personB">Choose Person B</label>
+                            <select id="personB" required>
+                                <option value="">Select a person</option>
+                            </select>
+                        </div>
+
+                        <div class="full-width" id="profilePreview"></div>
+
+                        <div id="aiLoading" class="ai-loading" style="display:none;">
+                            <div class="spinner"></div>
+                            <p>AI is analyzing your connection...</p>
+                        </div>
+
+                        <div>
+                            <label for="thirdSpace">Third Space Type</label>
+                            <input id="thirdSpace" type="text" placeholder="Hackathon, café, campus lounge..." required>
+                        </div>
+
+                        <div>
+                            <label for="eventName">Event / Place</label>
+                            <input id="eventName" type="text" placeholder="Lunaris Hacks" required>
+                        </div>
+
+                        <div class="full-width">
+                            <label for="notes">What did you talk about?</label>
+                            <textarea id="notes" placeholder="AI, startups, product ideas, internships, collaboration..." required></textarea>
+                        </div>
+
+                        <div class="full-width">
+                            <label for="connectionGoal">What do you want from this connection?</label>
+                            <input id="connectionGoal" type="text" placeholder="Friendship, mentorship, startup collaboration, job opportunity..." required>
+                        </div>
+
+                        <div class="full-width">
+                            <button class="btn primary" type="submit">Analyze with AI</button>
+                        </div>
+                    </div>
+                </form>
+
+                <div id="connectMessage"></div>
+            </div>
+
+            <div class="card">
+                <h2>Why this step matters</h2>
+                <p class="card-intro">
+                    This is where the spontaneous third-space encounter becomes structured.
+                    Person A adds context so the platform can generate better relationship guidance.
+                </p>
+
+                <div class="side-card">
+                    <h3>AI uses</h3>
+                    <p>
+                        Shared profile interests, conversation notes, third-space context,
+                        and user goals to decide what follow-up makes the most sense.
+                    </p>
+                </div>
+
+                <div class="side-card">
+                    <h3>Strongest demo framing</h3>
+                    <p>
+                        ThirdSpace does not just capture who you met. It helps you understand
+                        why the connection matters and what action to take next.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="app.js?v=2"></script>
+</body>
+</html>
